@@ -1,0 +1,11 @@
+name: ward_round_app
+description: General Surgery Ward interface prototype built with Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ^3.13.7
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  uses-material-design: true
